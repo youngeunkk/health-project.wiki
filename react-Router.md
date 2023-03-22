@@ -34,8 +34,6 @@ function App() {
         <Route path="/NewPR" element={<NewPR onCreatePR={onCreatePR}/>}/>
         <Route path="/recode" element={<Recode onChangeHomeMode={onChangeHomeMode}/>}/>
         <Route path="/update/:id" element={<Update onChangeHomeMode={onChangeHomeMode}/>}/>
-        <Route path="/login" element={<Login/>}/>
-        <Route path="/sineup" element={<SineUp/>}/>
       </Routes>
     </div>
  )
