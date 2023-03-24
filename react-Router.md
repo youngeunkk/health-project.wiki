@@ -1,6 +1,6 @@
 URL 경로에 따라 적절한 컴포넌트를 렌더링 하기 위해 react Router을 사용했습니다.
 
-index.js
+**index.js**
 ```
 import { BrowserRouter } from 'react-router-dom';
 
@@ -14,7 +14,7 @@ import { BrowserRouter } from 'react-router-dom';
 ```
 
 
-App.js
+**App.js**
 ```
 import { Routes, Route, useNavigate} from 'react-router-dom';
 
@@ -42,7 +42,7 @@ function App() {
 ```
 
 
-Card.js
+**Card.js**
 ```
 import { useDispatch, useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
