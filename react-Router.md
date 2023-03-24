@@ -82,7 +82,7 @@ export default Card;
 
 위 Card.js 에서   
 
-**<button id="update" onClick={()=>{navigate(`/update/${card.id}`)}}>수정</button>**   
+**<button id="update" onClick={()=>{navigate(`/update/${card.id}`)}}>수정</button>**  에서  
 
--> id 값과 일치하는 recode(훈련일지)를 불러옴 
+id 값과 일치하는 recode(훈련일지)를 불러옴 
 
