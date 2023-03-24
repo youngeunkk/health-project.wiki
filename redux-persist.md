@@ -86,8 +86,8 @@ root.render(
 * 유지하고 싶은 redux store를 인자로 넣으면 persistor 객체 반환   
 3. **PersistGate**
 * 유지되는 store 값이 다시 redix에 저장될 때까지 app의 UI 렌더링을 지연시킴
- * loading: 로딩 과정에서 보여줄 컴포넌트
- * persistor: 로컬스토리지에 저장할 store (persistStore이 반환한 persistor 객체를 전달하면 됨)
+  * loading: 로딩 과정에서 보여줄 컴포넌트
+  * persistor: 로컬스토리지에 저장할 store (persistStore이 반환한 persistor 객체를 전달하면 됨)
 
 
 
