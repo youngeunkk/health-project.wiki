@@ -1,4 +1,4 @@
-chart 사용 위해 **recharts** 라이브러리 이용했습니다.   
+중량 값들을 Chart로 사용하기 위해 **recharts** 라이브러리 이용했습니다.   
 
 
 **Home.js**
